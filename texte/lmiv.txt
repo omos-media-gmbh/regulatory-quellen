@@ -1,6 +1,6 @@
 Konsolidierter TEXT: 32011R1169 — DE — 01.04.2025
 
-02011R1169 — DE — 01.04.2025 — 004.001
+02011R1169 — DE — 01.04.2025 — 004.005
 
 Dieser Text dient lediglich zu Informationszwecken und hat keine Rechtswirkung. Die EU-Organe übernehmen keine Haftung für seinen Inhalt. Verbindliche Fassungen der betreffenden Rechtsakte einschließlich ihrer Präambeln sind nur die im Amtsblatt der Europäischen Union veröffentlichten und auf EUR-Lex verfügbaren Texte. Diese amtlichen Texte sind über die Links in diesem Dokument unmittelbar zugänglich
 
@@ -87,6 +87,10 @@ Berichtigung, ABl. L 266 vom 30.9.2016, S. 7 (Nr. 1169/2011)
 ►C4
 
 Berichtigung, ABl. L 142 vom 1.6.2023, S. 41 (Nr. 1169/2011)
+
+►C5
+
+Berichtigung, ABl. L 91054 vom 11.12.2026, S. 1 (Nr. 1169/2011)
 
 ▼B
 
@@ -2707,69 +2711,65 @@ NENNUNG BESTIMMTER ZUTATEN MIT DER BEZEICHNUNG DER BETREFFENDEN KLASSE, GEFOLGT 
 
 Unbeschadet des Artikels 21 sind Lebensmittelzusatzstoffe und Lebensmittelenzyme, die nicht in Artikel 20 Buchstabe b aufgeführt sind und zu einer der in diesem Teil aufgeführten Klassen gehören, mit der Bezeichnung dieser Klasse zu benennen, gefolgt von ihrer speziellen Bezeichnung, oder gegebenenfalls der E-Nummer. Gehört eine Zutat zu mehreren Klassen, so ist die Klasse anzugeben, der die Zutat aufgrund ihrer hauptsächlichen Wirkung für das betreffende Lebensmittel zuzuordnen ist.
 
-Antioxidationsmittel
-
-Backtriebmittel
-
-Emulgator
-
-►C1
-
-Farbstoff
-◄
-
-Festigungsmittel
-
-Feuchthaltemittel
-
-Füllstoff
-
-Geliermittel
-
-Geschmacksverstärker
-
-Komplexbildner
-
-Konservierungsstoff
-
-Mehlbehandlungsmittel
-
-Modifizierte Stärke (
-
-20
-
-)
+▼C5
 
 Säuerungsmittel
 
 Säureregulator
 
-Schaummittel
+Trennmittel
 
 Schaumverhüter
 
-►C1
+Antioxidationsmittel
 
-Schmelzsalz
-◄
+Füllstoff
 
-(
+Farbstoff
+
+Emulgator
+
+Schmelzsalz (
+
+20
+
+)
+
+Festigungsmittel
+
+Geschmacksverstärker
+
+Mehlbehandlungsmittel
+
+Schaummittel
+
+Geliermittel
+
+Überzugsmittel
+
+Feuchthaltemittel
+
+Modifizierte Stärke (
 
 21
 
 )
 
+Konservierungsstoff
+
+Treibgas
+
+Backtriebmittel
+
+Komplexbildner
+
 Stabilisator
 
 Süßungsmittel
 
-Treibgas
-
-Trennmittel
-
-Überzugsmittel
-
 Verdickungsmittel
+
+▼B
 
 TEIL D —
 BEZEICHNUNG VON AROMEN IM ZUTATENVERZEICHNIS
@@ -3099,7 +3099,7 @@ Fleisch von Schweinen, frisch, gekühlt oder gefroren
 
 Fleisch von Schafen oder Ziegen, frisch, gekühlt oder gefroren
 
-Ex 02 07
+Ex 0207
 
 Fleisch von Hausgeflügel der Position 0105 , frisch, gekühlt oder gefroren
 
@@ -3559,10 +3559,10 @@ ABl. L 66 vom 13.3.1999, S. 16.
 
 20
 
-) Die Angabe der spezifischen Bezeichnung oder der E-Nummer ist nicht erforderlich.
+) Nur im Fall von Schmelzkäse und von Erzeugnissen auf der Grundlage von Schmelzkäse.
 
 (
 
 21
 
-) Nur im Fall von Schmelzkäse und von Erzeugnissen auf der Grundlage von Schmelzkäse.
+) Die Angabe der spezifischen Bezeichnung oder der E-Nummer ist nicht erforderlich.

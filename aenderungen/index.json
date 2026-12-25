@@ -1,5 +1,16 @@
 [
   {
+    "datum": "2026-12-25",
+    "id": "lmiv",
+    "name": "VO (EU) 1169/2011 – LMIV",
+    "vorher": "konsolidiert 2025-04-01",
+    "jetzt": "konsolidiert 2025-04-01",
+    "zeilenNeu": 27,
+    "zeilenWeg": 28,
+    "datei": "aenderungen/2026-12-25-lmiv.md",
+    "quelle": "https://eur-lex.europa.eu/legal-content/DE/TXT/?uri=CELEX:02011R1169-20250401"
+  },
+  {
     "datum": "2026-11-20",
     "id": "nemv",
     "name": "NemV",
