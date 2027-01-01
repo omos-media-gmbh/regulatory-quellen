@@ -1,6 +1,6 @@
-Konsolidierter TEXT: 32011R1169 — DE — 01.01.2018
+Konsolidierter TEXT: 32011R1169 — DE — 01.04.2025
 
-02011R1169 — DE — 01.01.2018 — 003.009
+02011R1169 — DE — 01.04.2025 — 004.005
 
 Dieser Text dient lediglich zu Informationszwecken und hat keine Rechtswirkung. Die EU-Organe übernehmen keine Haftung für seinen Inhalt. Verbindliche Fassungen der betreffenden Rechtsakte einschließlich ihrer Präambeln sind nur die im Amtsblatt der Europäischen Union veröffentlichten und auf EUR-Lex verfügbaren Texte. Diese amtlichen Texte sind über die Links in diesem Dokument unmittelbar zugänglich
 
@@ -28,7 +28,8 @@ Datum
 
 ►M1
 
-DELEGIERTE VERORDNUNG (EU) Nr. 1155/2013 DER KOMMISSION vom 21. August 2013
+DELEGIERTE VERORDNUNG (EU) Nr. 1155/2013 DER KOMMISSION
+vom 21. August 2013
 
 L 306
 
@@ -38,7 +39,8 @@ L 306
 
 ►M2
 
-DELEGIERTE VERORDNUNG (EU) Nr. 78/2014 DER KOMMISSION vom 22. November 2013
+DELEGIERTE VERORDNUNG (EU) Nr. 78/2014 DER KOMMISSION
+vom 22. November 2013
 
 L 27
 
@@ -48,13 +50,25 @@ L 27
 
 ►M3
 
-VERORDNUNG (EU) 2015/2283 DES EUROPÄISCHEN PARLAMENTS UND DES RATES vom 25. November 2015
+VERORDNUNG (EU) 2015/2283 DES EUROPÄISCHEN PARLAMENTS UND DES RATES
+vom 25. November 2015
 
 L 327
 
 1
 
 11.12.2015
+
+►M4
+
+DELEGIERTE VERORDNUNG (EU) 2024/2512 DER KOMMISSION
+vom 17. April 2024
+
+L 2512
+
+1
+
+25.9.2024
 
 Berichtigt durch:
 
@@ -73,6 +87,10 @@ Berichtigung, ABl. L 266 vom 30.9.2016, S. 7 (Nr. 1169/2011)
 ►C4
 
 Berichtigung, ABl. L 142 vom 1.6.2023, S. 41 (Nr. 1169/2011)
+
+►C5
+
+Berichtigung, ABl. L 91054 vom 11.12.2026, S. 1 (Nr. 1169/2011)
 
 ▼B
 
@@ -1930,9 +1948,15 @@ sowie daraus gewonnene Erzeugnisse, außer Nüssen zur Herstellung von alkoholis
 
 Sellerie und daraus gewonnene Erzeugnisse;
 
+▼M4
+
 10.
 
-Senf und daraus gewonnene Erzeugnisse;
+Senf und daraus gewonnene Erzeugnisse, außer
+
+Behensäure mit einer Reinheit von mindestens 85 %, hergestellt nach zwei Destillationsschritten, zur Herstellung der Emulgatoren E 470a, E 471 und E 477;
+
+▼B
 
 11.
 
@@ -2687,68 +2711,65 @@ NENNUNG BESTIMMTER ZUTATEN MIT DER BEZEICHNUNG DER BETREFFENDEN KLASSE, GEFOLGT 
 
 Unbeschadet des Artikels 21 sind Lebensmittelzusatzstoffe und Lebensmittelenzyme, die nicht in Artikel 20 Buchstabe b aufgeführt sind und zu einer der in diesem Teil aufgeführten Klassen gehören, mit der Bezeichnung dieser Klasse zu benennen, gefolgt von ihrer speziellen Bezeichnung, oder gegebenenfalls der E-Nummer. Gehört eine Zutat zu mehreren Klassen, so ist die Klasse anzugeben, der die Zutat aufgrund ihrer hauptsächlichen Wirkung für das betreffende Lebensmittel zuzuordnen ist.
 
-Antioxidationsmittel
-
-Backtriebmittel
-
-Emulgator
-
-►C1
-
-Farbstoff
-◄
-
-Festigungsmittel
-
-Feuchthaltemittel
-
-Füllstoff
-
-Geliermittel
-
-Geschmacksverstärker
-
-Komplexbildner
-
-Konservierungsstoff
-
-Mehlbehandlungsmittel
-
-Modifizierte Stärke (
-
-20
-
-)
+▼C5
 
 Säuerungsmittel
 
 Säureregulator
 
-Schaummittel
+Trennmittel
 
 Schaumverhüter
 
-►C1
+Antioxidationsmittel
 
-Schmelzsalz
-◄
-(
+Füllstoff
+
+Farbstoff
+
+Emulgator
+
+Schmelzsalz (
+
+20
+
+)
+
+Festigungsmittel
+
+Geschmacksverstärker
+
+Mehlbehandlungsmittel
+
+Schaummittel
+
+Geliermittel
+
+Überzugsmittel
+
+Feuchthaltemittel
+
+Modifizierte Stärke (
 
 21
 
 )
 
+Konservierungsstoff
+
+Treibgas
+
+Backtriebmittel
+
+Komplexbildner
+
 Stabilisator
 
 Süßungsmittel
 
-Treibgas
-
-Trennmittel
-
-Überzugsmittel
-
 Verdickungsmittel
+
+▼B
 
 TEIL D —
 BEZEICHNUNG VON AROMEN IM ZUTATENVERZEICHNIS
@@ -3078,7 +3099,7 @@ Fleisch von Schweinen, frisch, gekühlt oder gefroren
 
 Fleisch von Schafen oder Ziegen, frisch, gekühlt oder gefroren
 
-Ex 02 07
+Ex 0207
 
 Fleisch von Hausgeflügel der Position 0105 , frisch, gekühlt oder gefroren
 
@@ -3092,6 +3113,7 @@ Der vorhandene Alkoholgehalt von Getränken mit einem Alkoholgehalt von mehr als
 
 oder alc.
 ◄
+
 “ vorangestellt werden.
 
 Der Alkoholgehalt wird bei 20 °C bestimmt.
@@ -3404,37 +3426,43 @@ in Anhang XIII Teil A Nummer 1 angegebene Maßeinheiten
 
 1
 
-) ABl. L 139 vom 30.4.2004, S. 1.
+)
+ABl. L 139 vom 30.4.2004, S. 1.
 
 (
 
 2
 
-) ABl. L 354 vom 31.12.2008, S. 7.
+)
+ABl. L 354 vom 31.12.2008, S. 7.
 
 (
 
 3
 
-) ABl. L 354 vom 31.12.2008, S. 16.
+)
+ABl. L 354 vom 31.12.2008, S. 16.
 
 (
 
 4
 
-) ABl. L 354 vom 31.12.2008, S. 34.
+)
+ABl. L 354 vom 31.12.2008, S. 34.
 
 (
 
 5
 
-) ABl. L 139 vom 30.4.2004, S. 55.
+)
+ABl. L 139 vom 30.4.2004, S. 55.
 
 (
 
 6
 
-) ABl. L 376 vom 27.12.2006, S. 21.
+)
+ABl. L 376 vom 27.12.2006, S. 21.
 
 (
 
@@ -3446,55 +3474,66 @@ in Anhang XIII Teil A Nummer 1 angegebene Maßeinheiten
 
 8
 
-) ABl. L 93 vom 31.3.2006, S. 1.
+)
+ABl. L 93 vom 31.3.2006, S. 1.
 
 (
 
 9
 
-) ABl. L 93 vom 31.3.2006, S. 12.
+)
+ABl. L 93 vom 31.3.2006, S. 12.
 
 (
 
 10
 
-) ABl. L 183 vom 12.7.2002, S. 51.
+)
+ABl. L 183 vom 12.7.2002, S. 51.
 
 (
 
 11
 
-) ABl. L 164 vom 26.6.2009, S. 45.
+)
+ABl. L 164 vom 26.6.2009, S. 45.
 
 (
 
 12
 
-) ABl. L 124 vom 20.5.2009, S. 21.
+)
+ABl. L 124 vom 20.5.2009, S. 21.
 
 (
 
 13
 
-) ABl. L 204 vom 21.7.1998, S. 37.
+)
+ABl. L 204 vom 21.7.1998, S. 37.
 
 (
 
 14
 
-) ABl. L 304 vom 22.11.2011, S. 18“.
+)
+ABl. L 304 vom 22.11.2011, S. 18
+“.
 
 (
 
 15
 
-) ABl. L 304 vom 22.11.2011, S. 18“.
+)
+ABl. L 304 vom 22.11.2011, S. 18
+“.
 
 (
 
 16
 
-) ABl. L 314 vom 1.12.2009, S. 10.
+)
+ABl. L 314 vom 1.12.2009, S. 10.
 
 (
 
@@ -3506,22 +3545,24 @@ in Anhang XIII Teil A Nummer 1 angegebene Maßeinheiten
 
 18
 
-) ABl. L 66 vom 13.3.1999, S. 26.
+)
+ABl. L 66 vom 13.3.1999, S. 26.
 
 (
 
 19
 
-) ABl. L 66 vom 13.3.1999, S. 16.
+)
+ABl. L 66 vom 13.3.1999, S. 16.
 
 (
 
 20
 
-) Die Angabe der spezifischen Bezeichnung oder der E-Nummer ist nicht erforderlich.
+) Nur im Fall von Schmelzkäse und von Erzeugnissen auf der Grundlage von Schmelzkäse.
 
 (
 
 21
 
-) Nur im Fall von Schmelzkäse und von Erzeugnissen auf der Grundlage von Schmelzkäse.
+) Die Angabe der spezifischen Bezeichnung oder der E-Nummer ist nicht erforderlich.

@@ -1,16 +1,16 @@
 {
-  "am": "2026-12-31",
+  "am": "2027-01-01",
   "aenderungen": [
     {
-      "datum": "2026-12-31",
+      "datum": "2027-01-01",
       "id": "lmiv",
       "name": "VO (EU) 1169/2011 – LMIV",
-      "vorher": "konsolidiert 2025-04-01",
-      "jetzt": "konsolidiert 2018-01-01",
-      "zeilenNeu": 51,
-      "zeilenWeg": 81,
-      "datei": "aenderungen/2026-12-31-lmiv.md",
-      "quelle": "https://eur-lex.europa.eu/legal-content/DE/TXT/?uri=CELEX:02011R1169-20180101"
+      "vorher": "konsolidiert 2018-01-01",
+      "jetzt": "konsolidiert 2025-04-01",
+      "zeilenNeu": 80,
+      "zeilenWeg": 50,
+      "datei": "aenderungen/2027-01-01-lmiv.md",
+      "quelle": "https://eur-lex.europa.eu/legal-content/DE/TXT/?uri=CELEX:02011R1169-20250401"
     }
   ],
   "funde": 0
